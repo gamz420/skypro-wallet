@@ -1,0 +1,95 @@
+.form {
+  padding: 18px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.input {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  outline: none;
+}
+.input:focus {
+  border-color: rgba(30, 162, 106, 0.45);
+  box-shadow: 0 0 0 4px rgba(30, 162, 106, 0.12);
+}
+
+.fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.legend {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip,
+.chipActive {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 10px 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  background: #f2f3f5;
+}
+.chip:hover {
+  background: #eceef1;
+}
+.chipActive {
+  background: rgba(30, 162, 106, 0.12);
+  border-color: rgba(30, 162, 106, 0.38);
+}
+
+.help {
+  color: var(--muted);
+  font-size: 12px;
+  min-height: 16px;
+}
+
+.submit {
+  margin-top: 8px;
+  border: 0;
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.submit:hover {
+  background: var(--primary-hover);
+}
+.submit:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .form {
+    padding: 16px;
+  }
+}
